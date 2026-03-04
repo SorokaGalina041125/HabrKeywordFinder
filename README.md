@@ -47,7 +47,7 @@
 
 ```bash
 # 1. Клонировать
-git clone <https://github.com/SorokaGalina041125/HabrKeywordFinder>
+git clone https://github.com/SorokaGalina041125/HabrKeywordFinder
 cd HabrKeywordFinder
 
 # 2. Виртуальное окружение
