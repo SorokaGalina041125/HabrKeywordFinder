@@ -1,0 +1,13 @@
+# Основные зависимости
+requests-html==0.10.0
+beautifulsoup4==4.12.3
+lxml==5.3.0
+lxml_html_clean==0.4.0
+cssselect==1.2.0
+fake-useragent==2.0.3
+
+# Для работы requests-html
+pyppeteer==2.0.0
+aiofiles==24.1.0
+w3lib==2.2.1
+parse==1.20.2

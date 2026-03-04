@@ -1,0 +1,38 @@
+# Виртуальное окружение
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Результаты поиска
+results/
+*.json
+!results/.gitkeep
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Установочные файлы
+*.egg-info/
+dist/
+build/
